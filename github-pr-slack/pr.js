@@ -11,7 +11,7 @@ globalThis.PRSlack = (() => {
     if (parsed.origin !== 'https://github.com' || !match || !title.trim()) return null;
     const canonical = `${parsed.origin}/${match[1]}/${match[2]}/pull/${match[3]}`;
     const cleanTitle = title.trim().replace(/\s+/g, ' ');
-    const number = `#${match[3]}`;
+    const number = `${match[2]}#${match[3]}`;
     const label = `${number} — ${cleanTitle}`;
     const slackTitle = cleanTitle.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     return {

@@ -12,12 +12,12 @@ The icon shows **✓** after copying or **!** on failure (hover for the error). 
 
 Dia uses the same Chromium extension install flow. The default shortcut leaves **⌘⇧C** alone. You can change the binding at `chrome://extensions/shortcuts` (or `dia://extensions/shortcuts` in Dia) if another extension or a custom browser shortcut already uses it.
 
-Example: **#123** links to the PR, followed by the plain title: **— Fix login redirect**.
+Example: **repo#123** links to the PR, followed by the plain title: **— Fix login redirect**.
 
 The clipboard contains an HTML link for rich-text paste, plus Slack markup as plain text:
 
 ```
-<https://github.com/owner/repo/pull/123|#123> — Fix login redirect
+<https://github.com/owner/repo/pull/123|repo#123> — Fix login redirect
 ```
 
 Slack's plain-text / Markdown composer may keep the markup as literal text. Use its rich-text composer and normal paste for the clickable title.

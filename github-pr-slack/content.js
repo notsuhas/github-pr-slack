@@ -17,7 +17,7 @@
     button.id = id;
     button.type = 'button';
     button.textContent = 'Copy for Slack';
-    button.title = 'Copy this PR with its title, number, and link';
+    button.title = 'Copy this PR with its title, repo and number, and link';
     button.setAttribute('aria-live', 'polite');
     button.addEventListener('click', async () => {
       const current = PRSlack.read();
